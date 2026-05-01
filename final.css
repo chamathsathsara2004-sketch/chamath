@@ -209,7 +209,6 @@ ul li a:hover {
 .main1 {
     width: 100%;
     min-height: 100vh;
-    background: linear-gradient(to top, rgba(0,0,0,0.85) 50%, rgba(0,0,0,0.85) 50%), url(bck-web.jpg);
     background-position: center;
     background-size: cover;
 }
@@ -555,7 +554,6 @@ ul li a:hover {
 .loginmain{
     width: 100%;
     min-height: 100vh;
-    background: linear-gradient(to top, rgba(0,0,0,0.85) 50%, rgba(0,0,0,0.85) 50%), url(bck-web.jpg);
     background-position: center;
     background-size: cover;
 }
